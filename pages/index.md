@@ -56,7 +56,7 @@ ASTRON LAGRANGE (AKA ASTRON2L, むむむP), THE OWNER OF THIS HOMEPAGE, IS
 
 <hr>
 
-In case something concise is what you are looking for, here are some pick-ups.
+Here are some pick-ups :)
 <br/>
 <br/>
 <b>Music:</b>
@@ -96,6 +96,13 @@ In case something concise is what you are looking for, here are some pick-ups.
         <span class="music-title">[Cinematic][Ethnic][Soundscape]</span>
         <iframe class="music-player"
             src="https://bandcamp.com/EmbeddedPlayer/album=4183010963/size=small/bgcol=333333/linkcol=2ebd35/track=3096072934/transparent=true/"
+            seamless>
+        </iframe>
+    </div>
+    <div class="music-row">
+        <span class="music-title">[Cinematic][Fusion][Energetic]</span>
+        <iframe class="music-player"
+            src="https://bandcamp.com/EmbeddedPlayer/album=2786612205/size=small/bgcol=333333/linkcol=2ebd35/track=4173421791/transparent=true/"
             seamless>
         </iframe>
     </div>
@@ -146,6 +153,23 @@ In case something concise is what you are looking for, here are some pick-ups.
             target="_blank"
             rel="noopener noreferrer">
             <img src="/assets/img/https-astroneko404.github.io-Katamari-Progress-Checker-.png"
+                alt="Website preview"
+                loading="lazy">
+        </a>
+    </div>
+</div>
+<br/>
+<b>Games:</b>
+<div class="website-list">
+    <div class="website-row">
+        <div class="website-text">
+            765 Museum - MetroCross
+        </div>
+        <a href="https://astron2l.itch.io/765-museum-metrocross-web"
+            class="website-preview"
+            target="_blank"
+            rel="noopener noreferrer">
+            <img src="/assets/img/MetroCrossHaruka.png"
                 alt="Website preview"
                 loading="lazy">
         </a>
